@@ -3,8 +3,8 @@
         {
             "name": "Target 1",
             "includePath": [
-                "d:\\stm32源码\\stm32_base\\stm32_base\\01_led_register\\Start",
-                "d:\\stm32源码\\stm32_base\\stm32_base\\01_led_register\\User"
+                "e:\\01_led_register\\Start",
+                "e:\\01_led_register\\User"
             ],
             "defines": [
                 "__CC_ARM",
